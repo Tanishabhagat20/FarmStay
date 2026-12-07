@@ -1,0 +1,29 @@
+# FarmStay – Farmhouse Booking Website
+
+FarmStay is a farmhouse booking website project developed using ASP.NET Core MVC and C#.
+
+## Technologies Used
+- ASP.NET Core MVC
+- C#
+- HTML
+- CSS
+- Visual Studio
+- .NET 10
+
+## Current Features
+- Login page interface
+- Registration page interface
+- Navigation between Login and Registration pages
+
+## Project Status
+This project is currently under development. The Login and Registration pages are front-end interfaces. Authentication and database integration have not yet been implemented.
+
+## Future Plans
+- Homepage design
+- Farmhouse listings
+- Search functionality
+- Booking functionality
+- Database integration
+
+## Developer
+Created as a learning project.
